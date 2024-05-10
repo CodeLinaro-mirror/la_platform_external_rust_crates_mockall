@@ -10,10 +10,10 @@
 # See Cargo.toml.orig for the original contents.
 
 [package]
-edition = "2018"
-rust-version = "1.45"
+edition = "2021"
+rust-version = "1.60"
 name = "mockall"
-version = "0.11.4"
+version = "0.12.1"
 authors = ["Alan Somers <asomers@gmail.com>"]
 exclude = [
     "examples/*",
@@ -31,7 +31,7 @@ keywords = [
     "testing",
 ]
 categories = ["development-tools::testing"]
-license = "MIT/Apache-2.0"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/asomers/mockall"
 
 [package.metadata.docs.rs]
@@ -73,10 +73,11 @@ version = "2.0"
 version = "1.1"
 
 [dependencies.mockall_derive]
-version = "=0.11.4"
+version = "=0.12.1"
 
 [dependencies.predicates]
-version = "2.0.1"
+version = "3.0.0"
+default-features = false
 
 [dependencies.predicates-tree]
 version = "1.0"
@@ -88,7 +89,7 @@ version = "0.1.38"
 version = "0.3.7"
 
 [dev-dependencies.mockall_double]
-version = "^0.3.0"
+version = "^0.3.1"
 
 [dev-dependencies.serde]
 version = "1.0"
@@ -100,7 +101,7 @@ version = "1.0"
 version = "1.0"
 
 [dev-dependencies.tracing]
-version = "0.1.23"
+version = "0.1.32"
 
 [features]
 nightly = [
